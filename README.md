@@ -163,6 +163,11 @@ injected. Removing a sidecar deletes all of its values.
 This needs [mcp-joplin](https://github.com/Darkflib/mcp-joplin) 0.2 or later. Older checkouts,
 from when it was `mcp-joplin-streamable-sse`, use that name for both the path and the command.
 
+mcp-joplin is archived and no longer maintained, so treat this as an example of a sidecar rather
+than a recommendation. Joplin has its own
+[built-in MCP server](https://joplinapp.org/help/apps/ai_mcp), which needs no sidecar. If you do
+run mcp-joplin, read its [known issues](https://github.com/Darkflib/mcp-joplin/issues/24) first.
+
 Then *Secrets → MCP_API_KEY → Generate*, and paste the copied key into your
 MCP client's `X-API-Key` header. `JOPLIN_BASE_URL` / `JOPLIN_TOKEN` come from
 the shared settings as usual.
