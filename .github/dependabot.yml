@@ -4,6 +4,9 @@ updates:
     directory: /
     schedule:
       interval: weekly
+    # Let new releases age before proposing them (supply-chain hygiene).
+    cooldown:
+      default-days: 7
     groups:
       # One PR for routine minor/patch bumps; majors still arrive separately.
       dev-dependencies:
@@ -18,3 +21,6 @@ updates:
     directory: /
     schedule:
       interval: weekly
+    # Let new releases age before proposing them (supply-chain hygiene).
+    cooldown:
+      default-days: 7
