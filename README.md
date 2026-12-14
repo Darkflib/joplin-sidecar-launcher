@@ -325,4 +325,4 @@ to set the JSON; absolute `command` paths (run `which python3`).
 
 ## Licence
 
-MIT
+MIT — see [LICENSE](LICENSE).
